@@ -1,0 +1,6 @@
+.git
+.agents/
+node_modules/
+implementation_plan.md
+Dockerfile
+cloudbuild.yaml
